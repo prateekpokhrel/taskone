@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editkaro.in - Portfolio</title>
+
+  <!--  Corrected link paths -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="weblogo.png" />
+</head>
+<body>
+
+  <!-- Navbar (consistent with main site) -->
+<header class="navbar">
+  <a href="portfolio.html" class="logo">Editkaro<span>.in</span></a>
+
+  <div class="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+
+  <nav class="nav-links">
+    <a href="portfolio.html" class="active">Portfolio</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Transforming Your Ideas Into <span>Stunning Visuals</span></h1>
+      <p>Professional Video Editing • Social Media Marketing • Brand Growth</p>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="work" class="portfolio-section">
+    <h2>Our Work</h2>
+
+    <!-- Filter Buttons -->
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="short">Short Form</button>
+      <button class="filter-btn" data-category="long">Long Form</button>
+      <button class="filter-btn" data-category="gaming">Gaming</button>
+      <button class="filter-btn" data-category="football">Football</button>
+      <button class="filter-btn" data-category="ads">Ads</button>
+      <button class="filter-btn" data-category="anime">Anime</button>
+    </div>
+
+    <!-- Video Gallery -->
+    <div class="video-gallery">
+      <!-- Short Form -->
+      <div class="video-card" data-category="short">
+        <video src="../videos/short1.mp4" muted loop></video>
+        <div class="overlay"><h3>Short Form Edit</h3></div>
+      </div>
+
+      <div class="video-card" data-category="short">
+        <video src="../videos/short2.mp4" muted loop></video>
+        <div class="overlay"><h3>Short Form Edit</h3></div>
+      </div>
+
+      <!-- Long Form -->
+      <div class="video-card" data-category="long">
+        <video src="../videos/long1.mp4" muted loop></video>
+        <div class="overlay"><h3>Long Form Edit</h3></div>
+      </div>
+
+      <div class="video-card" data-category="long">
+        <video src="../videos/long.mp4" muted loop></video>
+        <div class="overlay"><h3>Long Form Edit</h3></div>
+      </div>
+
+      <!-- Football -->
+      <div class="video-card" data-category="football">
+        <video src="../videos/football.mp4" muted loop></video>
+        <div class="overlay"><h3>Football Edit</h3></div>
+      </div>
+
+      <div class="video-card" data-category="football">
+        <video src="../videos/football1.mp4" muted loop></video>
+        <div class="overlay"><h3>Football Edit</h3></div>
+      </div>
+
+      <!-- Gaming -->
+      <div class="video-card" data-category="gaming">
+        <video src="../videos/gaming.mp4" muted loop></video>
+        <div class="overlay"><h3>Gaming Montage</h3></div>
+      </div>
+
+      <!-- Ads -->
+      <div class="video-card" data-category="ads">
+        <video src="../videos/ads.mp4" muted loop></video>
+        <div class="overlay"><h3>Product Ad</h3></div>
+      </div>
+
+      <div class="video-card" data-category="ads">
+        <video src="../videos/ads1.mp4" muted loop></video>
+        <div class="overlay"><h3>Product Ad</h3></div>
+      </div>
+
+      <!-- Anime -->
+      <div class="video-card" data-category="anime">
+        <video src="../videos/anime.mp4" muted loop></video>
+        <div class="overlay"><h3>Anime Edit</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Lightbox -->
+  <div id="videoModal" class="modal">
+    <span class="close">&times;</span>
+    <video id="modalVideo" controls autoplay></video>
+  </div>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>© 2025 Editkaro.in - All Rights Reserved | Designed by <strong style="color: #ff4c29;">Pratik</strong></p>
+  </footer>
+
+  <!-- JS Path -->
+  <script src="script.js"></script>
+
+</body>
+</html>
